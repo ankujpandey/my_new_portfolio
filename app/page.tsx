@@ -916,6 +916,7 @@ export default function Portfolio() {
                     src="/my_image.png"
                     alt="Ankuj Pandey Profile"
                     fill
+                    priority
                     sizes="(max-width: 640px) 192px, (max-width: 768px) 256px, 320px"
                     className="object-cover [object-position:50%_15%]"
                   />
@@ -998,17 +999,6 @@ export default function Portfolio() {
                   onClick={() => scrollToSection("projects")}>
                   View My Work
                 </Button>
-                {/* <Button
-                  variant="outline"
-                  size="lg"
-                  className={`transform hover:scale-105 transition-all duration-300 ${
-                    isDarkMode
-                      ? "border-slate-600 hover:bg-slate-800 bg-transparent text-white"
-                      : "border-orange-300 hover:bg-orange-50 bg-transparent"
-                  }`}>
-                  <Download className="mr-2 h-4 w-4" />
-                  Download CV
-                </Button> */}
                 <a
                   href="/Ankuj_Resume.pdf"
                   download
