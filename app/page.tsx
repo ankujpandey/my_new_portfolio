@@ -154,24 +154,30 @@ export default function Portfolio() {
         "Tailwind CSS",
         "MUI",
       ],
-      liveUrl: "https://github.com/ankujpandey/Projexure",
+      liveUrl: "#",
+      // liveUrl: "https://github.com/ankujpandey/Projexure",
       githubUrl: "https://github.com/ankujpandey/Projexure",
     },
-    // {
-    //   title: "Weather Dashboard",
-    //   description:
-    //     "Beautiful weather application with location-based forecasts, interactive maps, and detailed weather analytics.",
-    //   images: [
-    //     "/placeholder.svg?height=300&width=500",
-    //     "/placeholder.svg?height=300&width=500",
-    //     "/placeholder.svg?height=300&width=500",
-    //     "/placeholder.svg?height=300&width=500",
-    //     "/placeholder.svg?height=300&width=500",
-    //   ],
-    //   technologies: ["React", "API Integration", "Chart.js", "Tailwind"],
-    //   liveUrl: "#",
-    //   githubUrl: "#",
-    // },
+    {
+      title: "E-mart",
+      description:
+        "E-commerce platform for buying and selling products with user-friendly interface and secure payment options.",
+      images: [
+        "/pic1_e_mart.jpeg?height=300&width=500",
+        "/pic2_e_mart.jpeg?height=300&width=500",
+        "/pic3_e_mart.jpeg?height=300&width=500",
+        "/pic4_e_mart.jpeg?height=300&width=500",
+      ],
+      technologies: [
+        "React.js",
+        "Context API",
+        "Bootstrap",
+        "MUI",
+        "Netlify"
+      ],
+      liveUrl: "https://ankuj-e-mart.netlify.app/",
+      githubUrl: "https://github.com/ankujpandey/e-mart",
+    },
   ];
 
   useEffect(() => {
@@ -581,19 +587,19 @@ export default function Portfolio() {
         "/intern_certificate.jpg?height=400&width=600&text=Internship+Certificate",
       ],
     },
-    // {
-    //   type: "Certification",
-    //   title: "AWS Certified Developer – Associate",
-    //   institution: "Amazon Web Services",
-    //   period: "2023",
-    //   location: "Online",
-    //   description:
-    //     "Validated skills in cloud application development using AWS services",
-    //   icon: Award,
-    //   certificateImages: [
-    //     "/placeholder.svg?height=400&width=600&text=Degree+Certificate",
-    //   ],
-    // },
+    {
+      type: "Certificate",
+      title: "UGC NET (Assistant Professor & Ph.D.)",
+      institution: "National Testing Agency (NTA)",
+      period: "June 2024",
+      location: "India",
+      description:
+        "Qualified UGC NET (Assistant Professor and Ph.D. admission eligibility) in Comp. Sci. and Applications.",
+      icon: Award,
+      certificateImages: [
+        "/ugc_net_certificate.png?height=400&width=600&text=UGC+NET+Certificate",
+      ],
+    },
   ];
 
   const experience = [

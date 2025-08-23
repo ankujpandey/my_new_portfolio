@@ -41,6 +41,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="icon" href="/favicon2_ankuj.png" />
+        <link rel="preload" as="image" href="/my_image.png" />
       </head>
       <body>{children}</body>
     </html>
