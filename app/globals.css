@@ -241,3 +241,114 @@
   position: relative;
   min-width: 100%;
 }
+
+/* v2 preview: drifting background blobs */
+@keyframes blob {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(40px, -30px) scale(1.08);
+  }
+  66% {
+    transform: translate(-30px, 25px) scale(0.95);
+  }
+}
+
+.animate-blob {
+  animation: blob 16s ease-in-out infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* v2 preview: page-wide ambient background */
+.ambient-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(120px);
+  will-change: transform;
+}
+.ambient-blob-1 {
+  width: 42vw; height: 42vw; top: -12vw; left: -8vw;
+  animation: aurora-1 26s ease-in-out infinite;
+}
+.ambient-blob-2 {
+  width: 38vw; height: 38vw; top: 20vh; right: -10vw;
+  animation: aurora-2 32s ease-in-out infinite;
+}
+.ambient-blob-3 {
+  width: 34vw; height: 34vw; bottom: -10vw; left: 20vw;
+  animation: aurora-3 29s ease-in-out infinite;
+}
+.ambient-blob-4 {
+  width: 28vw; height: 28vw; top: 45vh; left: 45vw;
+  animation: aurora-4 36s ease-in-out infinite;
+}
+@keyframes aurora-1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(18vw, 12vh) scale(1.15); }
+}
+@keyframes aurora-2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-16vw, 18vh) scale(0.9); }
+}
+@keyframes aurora-3 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(14vw, -16vh) scale(1.1); }
+}
+@keyframes aurora-4 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(-20vw, -10vh) scale(1.2); }
+  66% { transform: translate(10vw, 8vh) scale(0.9); }
+}
+
+.ambient-grid {
+  animation: grid-pan 40s linear infinite;
+}
+@keyframes grid-pan {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 56px 56px, 56px 56px; }
+}
+
+.ambient-spark {
+  position: absolute;
+  bottom: -10px;
+  border-radius: 9999px;
+  opacity: 0;
+  animation-name: spark-rise;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes spark-rise {
+  0% { transform: translate(0, 0); opacity: 0; }
+  10% { opacity: 0.5; }
+  50% { transform: translate(24px, -55vh); }
+  90% { opacity: 0.35; }
+  100% { transform: translate(-12px, -110vh); opacity: 0; }
+}
+
+/* v2 preview: hero cards drift gently */
+.hero-card-float {
+  animation: hero-card-float 6s ease-in-out infinite;
+}
+@keyframes hero-card-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-card-float,
+  .animate-blob,
+  .ambient-blob,
+  .ambient-grid,
+  .ambient-spark {
+    animation: none;
+  }
+}
