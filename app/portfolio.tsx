@@ -90,6 +90,7 @@ import {
 import { GithubRepos } from "@/components/v2/github-repos";
 import { AmbientBackground } from "@/components/v2/ambient-background";
 import { HeroPortrait } from "@/components/v2/hero-portrait";
+import { AutoplayVideo } from "@/components/v2/autoplay-video";
 
 const HERO_ROLES = [
   "Full-Stack Developer",
@@ -1355,15 +1356,11 @@ export function PortfolioV2({ repos }: { repos: GithubRepo[] }) {
 
             <div className="relative order-1 lg:order-2">
               <div className="relative transform hover:scale-105 transition-transform duration-500 max-w-md mx-auto shadow-xl overflow-hidden rounded-lg lg:max-w-none">
-                <video
+                <AutoplayVideo
                   src="/developer1.mp4"
                   width={500}
                   height={400}
                   className="w-full h-auto object-cover"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
                 />
                 <div
                   className={`absolute inset-0 rounded-lg ${
